@@ -71,4 +71,18 @@ There are 3 levels of difficulty for the screwing task:
 
 # Scoring
 
-TODO
+For the scoring the sub tasks are weighted as shown in the following table:
+
+|sub task | weight $w_s$ |
+|---------|------------|
+|Pick up the nut | 10 |
+|Place the nut into the fixture | 10 |
+|Pick up the screw | 10 |
+|Align screw into nut | 40 |
+Tighten the screw | 20 |
+
+The task will be evaluated for a fixed number of iterations on each difficulty level. Initial poses of objects will be randomized across iterations, but identical for all participants. The total score is aggregated as the weighted sum of all successfully completed sub tasks over all iterations, as shown in the following equation,
+
+$$  \text{score} = \sum_{d \in D} \sum_{s \in S} w_{s} \cdot P(d,s)\, $$
+
+where $D$ is the set of difficulty levels, $S$ is the set of sub tasks, $w_s$ is the weight of sub task $s$ as indicated above, and $P(d,s)$ is the success rate of sub task $s$ on difficulty level $d$.
