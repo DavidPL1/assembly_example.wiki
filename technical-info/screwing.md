@@ -43,6 +43,31 @@ The red circles indicate the locations of the position sensors. Red arrows denot
 
 [[/imgs/screwing/fixture.png|fixture image]]
 
+# Difficulty levels
+There are 3 levels of difficulty for the screwing task:
+
+## Difficulty 1 (easy)
+* Screw and nut in upright position
+* Fixed spawn areas for screw, nut, and fixture
+* (noisy) Cartesian object poses
+* Small noise level for sensor values and poses
+* Fixed shape models for screw and nut
+* High friction gripper fingers
+
+## Difficulty 2 (medium)
+* Screw and nut in upright, lying or flipped position
+* Screw, nut, and fixture spawn randomly on the table
+* (noisy) Cartesian object poses
+* Medium noise level for sensor values and poses
+* Models for screw and nut vary in type and size
+* Realistic friction for gripper fingers
+
+## Difficulty 3 (vision-only)
+* Screw and nut in upright, lying or flipped position
+* Screw, nut, and fixture spawn randomly on the table
+* No Cartesian poses, realistic sensor noise
+* Models for screw and nut vary in type and size
+* Realistic friction for gripper fingers
 
 # Scoring
 
