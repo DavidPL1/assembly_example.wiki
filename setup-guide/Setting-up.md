@@ -15,7 +15,7 @@ First download the Assembly Docker Image from [here](https://owncloud.fraunhofer
 And then import the docker image to your local machine by running `docker load < docker.assembly_sever-vVERSION`, replacing VERSION with the version you donwloaded.
 Then tag the downlaoded image with the `latest` tag by running `docker tag s4dx/assembly_server:VERSION s4dx/assembly_server:latest`.
 
-Verify you are able to launch it by running `docker --rm -it s4dx/assembly_server`. The container should now start and show some INFO prints in your terminal. You can stop the container by pressing `C-c` (Ctr+c).
+Verify you are able to launch it by running `docker run --rm -it s4dx/assembly_server`. The container should now start and show some INFO prints in your terminal. You can stop the container by pressing `C-c` (Ctr+c).
 
 You can now proceed to [step 2: dockerize your code](#step2)
 
