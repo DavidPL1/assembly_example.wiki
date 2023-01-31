@@ -11,7 +11,7 @@ Setting up your code to interact with our simulation takes 3 steps:
 ## Step 1: Setup the Assembly Server Docker Image
 </a>
 
-First download the Assembly Docker Image from [here](#) (TODO: insert link, once available).
+First download the Assembly Docker Image from [here](https://owncloud.fraunhofer.de/index.php/s/y1WkDzWAcnGMoAw) (the password was provided to you in the mail announcing the docker image release).
 And then import the docker image to your local machine by running `docker load < docker.assembly_sever-vVERSION`, replacing VERSION with the version you donwloaded.
 Then tag the downlaoded image with the `latest` tag by running `docker tag s4dx/assembly_server:VERSION s4dx/assembly_server:latest`.
 
