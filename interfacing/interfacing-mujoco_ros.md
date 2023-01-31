@@ -33,10 +33,10 @@ Train mode offers more information, e.g. in the form of additional ground truth 
 Instead of going through the process of always building your docker image, i.e. building your catkin workspace from scratch, each time you change a line of code, you alternatively can launch the simulation server by running `docker run --rm --net=host -it s4dx/assembly_server task:=TASK`, replacing TASK with either `screwing` or `plugging`.
 Additionally you can provide the following options after task (values have to be defined with `:=`):
 
-Var         | verbose   | eval_mode | headless  |
-------------|-----------|-----------|-----------|
-values      | true/false| true/false| true/false|
-description | whether to print verbose sim output | whether to start in eval mode | whether to run headless |
+Var         | verbose   | eval_mode | headless  | difficulty_level                   |
+------------|-----------|-----------|-----------|------------------------------------|
+values      | true/false| true/false| true/false| 1-3 for screwing, 1-4 for plugging |
+description | whether to print verbose sim output | whether to start in eval mode | whether to run headless | difficulty level of the task|
 
 > **Warning**
 > The `--net=host` option runs the docker image without any network restrictions. So be extra careful and doublecheck that the image is downloaded from the official source and does not contain any harmful code.
