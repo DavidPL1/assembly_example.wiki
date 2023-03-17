@@ -23,30 +23,30 @@ There are 4 levels of difficulty for the plugging task:
 
 Difficulty 0 (baseline)
 
-  Cylindrical plug geometry
-  Slight overall sensor noise
-  No offset perturbation to the frame's pose 
-  Hight friction gripper fingers
+    Cylindrical plug geometry
+    Slight overall sensor noise
+    No offset perturbation to the frame's pose 
+    Hight friction gripper fingers
 
 Difficulty 1 (localization)
 
-  Varying plug geometry
-  Realistic overall sensor noise
-  Offset perturbation to the frame's pose
-  Hight friction gripper fingers
+    Varying plug geometry
+    Realistic overall sensor noise
+    Offset perturbation to the frame's pose
+    Hight friction gripper fingers
 
 Difficulty 2 (slippage)
 
-  Varying plug geometry
-  Realistic overall sensor noise
-  No offset perturbation to the frame's pose
-  Medium friction gripper fingers
+    Varying plug geometry
+    Realistic overall sensor noise
+    No offset perturbation to the frame's pose
+    Medium friction gripper fingers
 
 Difficulty 3 (combined)
 
-  Varying plug geometry
-  Realistic overall sensor noise
-  Offset perturbation to the frame's pose
-  Medium friction gripper fingers
+    Varying plug geometry
+    Realistic overall sensor noise
+    Offset perturbation to the frame's pose
+    Medium friction gripper fingers
 
 # Scoring
