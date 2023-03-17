@@ -59,6 +59,6 @@ Once you have built your docker images, you can proceed with [step 3: ]
 
 </a>
 
-To simulate our scoring and evaluation process, copy our example [docker-compose file](https://github.com/DavidPL1/assembly_example/blob/main/docker/docker-compose.yml) and replace `s4dx/assembly_screw_example:latest` with the identifier of the image you want to evaluate.
+To simulate our scoring and evaluation process, copy one of our example docker-compose files ([screwing](https://github.com/DavidPL1/assembly_example/blob/main/docker/docker-compose.screwing.yml), [plugging](https://github.com/DavidPL1/assembly_example/blob/main/docker/docker-compose.plugging.yml)) and replace `s4dx/assembly_screw_example:latest` with the identifier of the image you want to evaluate.
 Then run `docker-compose -f PATH_TO_YOUR_COMPOSE_FILE up`.
 Once the task is completed or the timeout condition is met, the score of your task will be printed in the terminal and the container will shutdown on its own. 
