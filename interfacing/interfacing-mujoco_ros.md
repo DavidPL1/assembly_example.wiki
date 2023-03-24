@@ -1,7 +1,5 @@
 [**HOME**](Home) > [**Interfacing the Simulation**](interfacing-mujoco_ros)
 
-Table of contents
-
 <a name="info">
 
 ## General Information
@@ -45,3 +43,18 @@ When started with the `--net=host` option, you can directly connect to the ROS m
 
 > **Note**
 > This requires your workspace to extend the assembly_server install space found in the server docker image, which can be copied to your host machine. The docker server is based on an Ubuntu 20.04 image; on request, we can also provide an 18.04 build version.
+
+## Task Cycle
+
+After starting the simulation docker, the simulation will be paused until you intiailize a ROS node and call the `/user_ready` ROS service. This must be your first interaction with the simulation.
+
+The simulation will be unpaused and you can access all information provided by the simulation and control the robot via ROS. 
+For the screw assembly the `/get_assembly_status` service call will provide information about the current status of the simulation and how long it took to complete the sub tasks of the screwing task. 
+For the screwing use case the simulation will be paused if the task is solved or fails (e.g. if an object drops to the floor and cannot be recovered).
+
+The `/reload_with_old_scene` and `/reload_with_new_scene` service calls can be used to restart the assembly. If this service is called before the assembly is finished the running assembly will be aborted. Note that the `/reload_with_old_scene` service is not available in eval mode. 
+After reloading the `/user_ready` service has to be called again before any other interaction with the simulation. 
+> **Warning**
+> Any used controllers have to be reloaded and restarted on each reload.
+
+Please find an example of how to interact with the simulation for the screwing use case [here](https://github.com/DavidPL1/assembly_example/blob/reload-service/docker/assembly_example_ros/nodes/assembly_screw).
