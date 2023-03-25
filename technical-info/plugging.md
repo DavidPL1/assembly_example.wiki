@@ -21,28 +21,28 @@ Each sensor publishes a second topic without noise if testing mode is active. Th
 
 There are 4 levels of difficulty for the plugging task:
 
-Difficulty 0 (baseline)
+Difficulty 1 (baseline)
 
     Cylindrical plug geometry
     Slight overall sensor noise
     No offset perturbation to the frame's pose 
     Hight friction gripper fingers
 
-Difficulty 1 (localization)
+Difficulty 2 (localization)
 
     Varying plug geometry
     Realistic overall sensor noise
     Offset perturbation to the frame's pose
     Hight friction gripper fingers
 
-Difficulty 2 (slippage)
+Difficulty 3 (slippage)
 
     Varying plug geometry
     Realistic overall sensor noise
     No offset perturbation to the frame's pose
     Medium friction gripper fingers
 
-Difficulty 3 (combined)
+Difficulty 4 (combined)
 
     Varying plug geometry
     Realistic overall sensor noise
