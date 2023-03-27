@@ -54,7 +54,11 @@ For the screwing use case the simulation will be paused if the task is solved or
 
 The `/reload_with_old_scene` and `/reload_with_new_scene` service calls can be used to restart the assembly. If this service is called before the assembly is finished the running assembly will be aborted. Note that the `/reload_with_old_scene` service is not available in eval mode. 
 After reloading the `/user_ready` service has to be called again before any other interaction with the simulation. 
-> **Warning**
+> :warning: **Warning**:
 > Any used controllers have to be reloaded and restarted on each reload.
+
+> :warning: **warning**:
+> Also keep in mind that on reloading the scene the ROS time resets to 0. Depending on your code, you might have to handle time resets explicitly! 
+
 
 Please find an example of how to interact with the simulation for the screwing use case [here](https://github.com/DavidPL1/assembly_example/blob/reload-service/docker/assembly_example_ros/nodes/assembly_screw).
