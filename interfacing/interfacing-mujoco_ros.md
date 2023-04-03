@@ -41,8 +41,15 @@ description | whether to print verbose sim output | whether to start in eval mod
 
 When started with the `--net=host` option, you can directly connect to the ROS master from your host machine, i.e., you can visualize the scene via `rviz` or display the camera image via `rqt_image`, and you can directly launch your application via roslaunch.
 
-> **Note**
+> :information_source: **Note**:
 > This requires your workspace to extend the assembly_server install space found in the server docker image, which can be copied to your host machine. The docker server is based on an Ubuntu 20.04 image; on request, we can also provide an 18.04 build version.
+
+#### Issues with X
+In case you face X related errors when using `--net=host` (i.e., the server launch fails and prints `Display invalid, too many tries`), check which display names are already taken on your host machine by executing the `w` command and inspecting the FROM column (e.g. :0, :1, ...).
+You can then provide the container with an arbitrary display name, which is not already taken, e.g. 3 by adding `-e CREATE_DISPLAY=3` to the docker run command.  
+
+> :information_source: **Note**:
+> A more accurate list of open displays can be gathered by inspecting the content of /tmp/.X11-unix.
 
 ## Task Cycle
 
