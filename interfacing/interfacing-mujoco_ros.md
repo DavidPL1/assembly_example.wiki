@@ -46,7 +46,7 @@ When started with the `--net=host` option, you can directly connect to the ROS m
 
 #### Issues with X
 In case you face X related errors when using `--net=host` (i.e., the server launch fails and prints `Display invalid, too many tries`), check which display names are already taken on your host machine by executing the `w` command and inspecting the FROM column (e.g. :0, :1, ...).
-You can then provide the container with an arbitrary display name, which is not already taken, e.g. 3 by adding `-e CREATE_DISPLAY=3` to the docker run command.  
+By default, the server will create display :4, but you can provide the container with an arbitrary display name which is not already taken, e.g. 3, by adding `-e CREATE_DISPLAY=3` to the docker run command.  
 
 > :information_source: **Note**:
 > A more accurate list of open displays can be gathered by inspecting the content of /tmp/.X11-unix.
