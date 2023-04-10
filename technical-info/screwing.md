@@ -86,3 +86,10 @@ The task will be evaluated for a fixed number of iterations on each difficulty l
 $$  \text{score} = \sum_{d \in D} \sum_{s \in S} w_{s} \cdot P(d,s)\, $$
 
 where $D$ is the set of difficulty levels, $S$ is the set of sub tasks, $w_s$ is the weight of sub task $s$ as indicated above, and $P(d,s)$ is the success rate of sub task $s$ on difficulty level $d$.
+
+### Align Screw Into Nut Clarification
+For the screw and nut to be considered aligned, the following criteria have to be met:
+
+1. the cartesian distance between nut head and screw tip must be below 0.002m
+2. the roll and pitch offset between screw and nut both have to be below $\frac{\pi}{9}$ degrees
+3. then the screw might need to be turned until its simulated thread is correctly aligned (rotation-wise of course) with the nut 
