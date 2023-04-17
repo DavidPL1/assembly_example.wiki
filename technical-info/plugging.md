@@ -93,3 +93,24 @@ In the case of ties, we break them by dividing the scores by the sum of the weig
 $$ \text{tiebreak score} = \frac{\text{score}}{\sum_{d \in D} \sum_{s \in S} w_s \cdot T(d,s)}, $$
 
 where $T(d,s)$ denotes the mean required time to solve sub task $s$ on difficulty level $d$. All other expressions are identical to the ones in the equation for score calculation.
+
+## Sub-task completion conditions
+
+### Pick up the plug
+
+Both gripper fingers are in contact with the plug.
+
+### Localize the frame
+
+Either one of the gripper fingers or the plug is in contact with the frame.
+
+### Align the plug into the frame
+
+The plug's bottom middle point is
+
+* within 0.002 meters (2 millimetres) of the fixture's middle point (hole) along the axes x and y and
+* is up to 0.052 meters (52 millimetres) above the fixture's bottom middle point.
+
+### Click-insert the plug
+
+The plug's bottom middle point is within 0.002 meters (2 millimetres) of the fixture's bottom middle point along all axes.
