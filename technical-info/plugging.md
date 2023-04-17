@@ -12,7 +12,7 @@ Properties can be found in the rosparam server under the depicted name. To get t
 
 **Sensors**
 
-Sensor topics can be listened to from the command line by running `rostopic echo /PATH/TO/SENSOR`, e.g., `rostopic echo /screw_top_pos`. 
+Sensor topics can be listened to from the command line by running `rostopic echo /PATH/TO/SENSOR`, e.g., `rostopic echo /plug_pos`. 
 Each sensor publishes a second topic without noise if testing mode is active. These topics can be reached by simply appending the `_GT` suffix to the topic path.
 
 > **Note**: The higher you choose the difficulty level, the less information you are provided with and the noisier the sensors get.
@@ -48,6 +48,26 @@ Difficulty 4 (combined)
     Realistic overall sensor noise
     Offset perturbation to the frame's pose
     Medium friction gripper fingers
+
+## Plug
+
+The following images display the dimensions of the different plug geometries. In the simulated scene, the plug's position and orientation are available via the `/plug_pos` and `/plug_quat` rostopics. The values streamed correspond to the position and orientation of the frame attached to the plug at its bottom middle point (see pictures). For the axes and the orientation of this frame, see the section on the fixtures -- when assembled, the plug's 6D pose should be the same as that of the fixture.
+
+The actual meshes are available from the `/home/assembly_server/share/assembly_demo/assets/meshes/plugging/collision` directory in the challenge docker image. The meshes are split into convex sub-meshes due to the simulator's collision-checking algorithm; the parts that belong together follow the naming convention `2023_icra_challenge_<GEOMETRY TYPE>_plug_<NUM>.STL`, where `<GEOMETRY TYPE>` is either `cylindrical`, `cuboid` or `triangular`, and `<NUM>` is the integer ID of the sub-mesh. The sub-meshes were exported with the same origin, so re-composing them should be possible by only importing them into the same project/environment (e.g. via Blender).
+
+[[/imgs/plugging/2023_icra_cylindrical_plug.png|cylindrical plug image]]
+[[/imgs/plugging/2023_icra_cuboid_plug.png|cuboid plug image]]
+[[/imgs/plugging/2023_icra_triangular_plug.png|triangular plug image]]
+
+## Fixture
+
+The following images display the dimensions of the different fixture geometries. In the simulated scene, the fixture's position and orientation are available via the `/fixture_pos` and `/fixture_quat` rostopics. The values streamed correspond to the position and orientation of the frame that is attached to the fixture at its bottom middle point (see pictures). The axis z of this frame is the direction of the plug insertion and points bottom-up, and the axis x is parallel to the longest dimension of the fixture.
+
+The actual meshes are available from the `/home/assembly_server/share/assembly_demo/assets/meshes/plugging/collision` directory in the challenge docker image. The meshes are split into convex sub-meshes due to the simulator's collision-checking algorithm; the parts that belong together follow the naming convention `2023_icra_challenge_<GEOMETRY TYPE>_<ID>.STL`, where `<GEOMETRY TYPE>` is either `cylindrical`, `cuboid` or `triangular`, and `<ID>` is either an integer ID for the sub-mesh or an ID in the form of `3_<NUM>` in the case of the cylindrical fixture. The sub-meshes were exported with the same origin, so re-composing them should be possible by only importing them into the same project/environment (e.g. via Blender).
+
+[[/imgs/plugging/2023_icra_cylindrical.png|cylindrical fixture image]]
+[[/imgs/plugging/2023_icra_cuboid.png|cuboid fixture image]]
+[[/imgs/plugging/2023_icra_triangular.png|triangular fixture image]]
 
 # Scoring
 
